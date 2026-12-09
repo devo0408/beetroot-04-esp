@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: /Users/denysvovk/workspace/espressive/hellow_world/build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver

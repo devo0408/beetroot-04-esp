@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/denysvovk/workspace/espressive/hellow_world/build/CMakeFiles/bootloader
+/Users/denysvovk/workspace/espressive/hellow_world/build/CMakeFiles/bootloader.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/CMakeFiles/bootloader-complete.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/denysvovk/workspace/espressive/hellow_world/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
